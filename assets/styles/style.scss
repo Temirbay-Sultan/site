@@ -1,0 +1,36 @@
+@use './reset.scss';
+@use './flex.scss';
+@use './variable.scss';
+
+.btn {
+  width: 48px;
+  height: 48px;
+
+  cursor: pointer;
+  color: white;
+
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 19px;
+
+  border: none;
+  background: #ff5146;
+  border-radius: 50%;
+  text-align: center;
+  box-shadow:
+    0 2px 4px rgba(62, 87, 137, 0.1),
+    0 6px 24px rgba(62, 87, 137, 0.1);
+}
+
+.btn-base {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 4px;
+  text-align: center;
+  font-family: inherit;
+  font-size: inherit;
+}

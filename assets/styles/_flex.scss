@@ -1,0 +1,5 @@
+@mixin container_mixin($padding:0) {
+  max-width: 110rem;
+  margin: 0 auto;
+  padding: $padding;
+}

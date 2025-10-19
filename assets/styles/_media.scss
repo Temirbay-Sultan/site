@@ -1,0 +1,19 @@
+@mixin media-x-small {
+  @media all and (max-width: 360px) { @content; }
+}
+
+@mixin media-small {
+  @media all and (max-width: 576px) { @content; }
+}
+
+@mixin media-medium {
+  @media all and (max-width: 768px) { @content; }
+}
+
+@mixin media-large {
+  @media all and (max-width: 1024px) { @content; }
+}
+
+@mixin media-extra-large {
+  @media all and (max-width: 1200px) { @content; }
+}
